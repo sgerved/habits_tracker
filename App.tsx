@@ -11,7 +11,7 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
-import HabitScreen from './src/features/presentation/components/HabitScreen.tsx';
+import HabitScreen from './src/features/habit/presentation/components/HabitScreen.tsx';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';

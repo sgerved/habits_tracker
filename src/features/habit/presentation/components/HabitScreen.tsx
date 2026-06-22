@@ -1,4 +1,4 @@
-import { Habit } from "../../domain/Habit";
+import { Habit } from "../../domain/Habit.ts";
 import { View, Text, StyleSheet } from "react-native";
 
 const HabitScreen = () => {
